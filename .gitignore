@@ -4,3 +4,5 @@ imagem.png
 # pastas que eu quero que va para o github
 /proibido 
 
+# todos os tipos de arquivos que eu nao quero q va
+*.jpeg
